@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Tdei.Api/Tdei.Api.csproj" />
+  <Project Path="Tdei.Core/Tdei.Core.csproj" />
+  <Project Path="Tdei.Functions/Tdei.Functions.csproj" />
+</Solution>
